@@ -17,9 +17,15 @@ Import the public GitHub repository into Vercel or Netlify. Build command: `npm 
 
 [Visit Tokenwise — LLM Cost Optimizer](https://tokenwise-llm-cost-optimizer-vert.vercel.app/)
 
-
-
 Screenshots and demo video will be added here.
+### Dashboard
+![Tokenwise Dashboard](dashboard.png.png)
+
+### Optimization Snapshot
+![Optimization Snapshot](optimization.png.png)
+
+### Model Pricing Comparison
+![Model Pricing](model-pricing.png.png)
 
 ## Decisions
 1. React + TypeScript: typed UI and calculations with a familiar ecosystem.
