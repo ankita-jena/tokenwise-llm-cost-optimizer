@@ -13,7 +13,13 @@ A responsive LLM spend estimator for engineering leads and founders who want to 
 Import the public GitHub repository into Vercel or Netlify. Build command: `npm run build`; output directory: `dist`. This starter is a client-side application. Do not collect real customer leads until a server-side database and email integration are connected.
 
 ## Screenshots and demo
-Add at least three genuine screenshots and a short demo video link here before submission.
+## Live Demo
+
+[Visit Tokenwise — LLM Cost Optimizer](https://tokenwise-llm-cost-optimizer-vert.vercel.app/)
+
+
+
+Screenshots and demo video will be added here.
 
 ## Decisions
 1. React + TypeScript: typed UI and calculations with a familiar ecosystem.
